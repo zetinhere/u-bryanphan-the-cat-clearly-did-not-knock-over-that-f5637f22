@@ -251,7 +251,8 @@ def draw():
     cv.ellipse(874, 734, 24, 66, coffee, rot=-0.16)            # coffee still inside
     cv.ellipse(688, 768, 20, 78, C('#c93b2e'), rot=-0.16)      # base end
     cv.poly([(706, 696), (742, 690), (758, 820), (722, 826)], C('#f0705c'))    # gloss stripe
-    cv.text(718, 740, "NOT ME", 4, C('#fff3da'))                # the mug's own testimony
+    cv.text(732, 708, "NOT", 5, C('#fff3da'))                   # the mug's own testimony
+    cv.text(748, 756, "ME.", 5, C('#fff3da'))
     # one last drip escaping the rim into the pool
     cv.line(862, 806, 852, 848, 10, coffee)
     cv.ellipse(850, 860, 13, 9, coffee)
